@@ -404,10 +404,10 @@
         <div class="section-heading">
           <p class="section-kicker" data-i18n="softwareKicker">Software development</p>
           <h2 id="software-analytics-title" data-i18n="softwareTitle">Software &amp; analytics</h2>
-          <p data-i18n="softwareIntro">Tools built to turn complex data into practical insights.</p>
+          <p data-i18n="softwareIntro">Tools for reliable machine learning workflows and practical data analysis.</p>
         </div>
         <div class="project-grid">
-          <article class="project-card solo-project">
+          <article class="project-card">
             <div class="card-top"><span class="project-type" data-i18n="scrimType">Independent project · Esports analytics</span></div>
             <h3>Scrimlytics</h3>
             <p data-i18n="scrimDesc">Built an Overwatch scrimmage analytics platform that transforms match logs into structured data, player and team metrics, and interactive dashboards. Supports fight and composition analysis, statistical comparisons, and automated reports for coaching decisions.</p>
@@ -416,6 +416,16 @@
               <div class="stack-row"><span class="stack-label" data-i18n="concepts">Concepts</span><span>Data Pipelines · Statistical Analysis · Data Visualization</span></div>
             </div>
             <p class="source-note" data-i18n="scrimPrivate">Source code currently in a private repository.</p>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><span class="project-type" data-i18n="leakType">ÉTS · Software Engineering Project (2023)</span></div>
+            <h3 data-i18n="leakTitle">ML Data Leakage Detection Plugin</h3>
+            <p data-i18n="leakDesc">Co-developed a PyCharm plugin that uses static code analysis to flag potential training/test data leakage in Python scripts and Jupyter notebooks. Integrated a containerized analysis engine through HTTP and developed Java client components that display leakage categories and source-line locations.</p>
+            <div class="project-stack">
+              <div class="stack-row"><span class="stack-label" data-i18n="technologies">Technologies</span><span>Java · PyCharm SDK · OkHttp · Docker Compose</span></div>
+              <div class="stack-row"><span class="stack-label" data-i18n="concepts">Concepts</span><span data-i18n="leakConcepts">Static Analysis · Data Leakage · ML Evaluation</span></div>
+            </div>
+            <div class="project-links"><a href="https://github.com/fwilhelmy/DataLeakageDetection" target="_blank" rel="noopener noreferrer" data-i18n="viewRepo">View repository ↗</a></div>
           </article>
         </div>
       </section>
@@ -514,10 +524,14 @@
         "allProjects": "Explore more public repositories on GitHub ↗",
         "softwareKicker": "Software development",
         "softwareTitle": "Software & analytics",
-        "softwareIntro": "Tools built to turn complex data into practical insights.",
+        "softwareIntro": "Tools for reliable machine learning workflows and practical data analysis.",
         "scrimType": "Independent project · Esports analytics",
         "scrimDesc": "Built an Overwatch scrimmage analytics platform that transforms match logs into structured data, player and team metrics, and interactive dashboards. Supports fight and composition analysis, statistical comparisons, and automated reports for coaching decisions.",
-        "scrimPrivate": "Source code currently in a private repository."
+        "scrimPrivate": "Source code currently in a private repository.",
+        "leakType": "ÉTS · Software Engineering Project (2023)",
+        "leakTitle": "ML Data Leakage Detection Plugin",
+        "leakDesc": "Co-developed a PyCharm plugin that uses static code analysis to flag potential training/test data leakage in Python scripts and Jupyter notebooks. Integrated a containerized analysis engine through HTTP and developed Java client components that display leakage categories and source-line locations.",
+        "leakConcepts": "Static Analysis · Data Leakage · ML Evaluation"
     },
     "fr": {
         "mlTrack": "Apprentissage automatique",
@@ -581,10 +595,14 @@
         "allProjects": "Explorer mes autres dépôts publics sur GitHub ↗",
         "softwareKicker": "Développement logiciel",
         "softwareTitle": "Logiciels et analytique",
-        "softwareIntro": "Des outils pour transformer des données complexes en informations utiles.",
+        "softwareIntro": "Des outils pour fiabiliser les processus d'apprentissage automatique et faciliter l'analyse des données.",
         "scrimType": "Projet indépendant · Analytique esport",
         "scrimDesc": "Développement d'une plateforme d'analyse des parties d'entraînement d'Overwatch qui transforme les journaux de match en données structurées, statistiques de joueurs et d'équipes et tableaux de bord interactifs. Comprend l'analyse des combats et des compositions, des comparaisons statistiques et des rapports automatisés pour appuyer les décisions d'entraînement.",
-        "scrimPrivate": "Le code source se trouve actuellement dans un dépôt privé."
+        "scrimPrivate": "Le code source se trouve actuellement dans un dépôt privé.",
+        "leakType": "ÉTS · Projet de génie logiciel (2023)",
+        "leakTitle": "Plugin de détection de fuites de données en ML",
+        "leakDesc": "Codéveloppement d'un plugin PyCharm utilisant l'analyse statique du code pour signaler les risques de fuite entre les données d'entraînement et de test dans les scripts Python et les notebooks Jupyter. Intégration d'un moteur d'analyse conteneurisé via HTTP et développement de composants clients Java affichant les types de fuite et les lignes de code concernées.",
+        "leakConcepts": "Analyse statique · Fuites de données · Évaluation ML"
     }
 };
     let selectedTrack = "ml";
